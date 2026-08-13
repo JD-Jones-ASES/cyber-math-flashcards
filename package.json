@@ -1,0 +1,9 @@
+{
+  "name": "cyber-math-flashcards",
+  "private": true,
+  "description": "Browser-based math flashcards with a cyberpunk look.",
+  "scripts": {
+    "test": "node --test test/math.test.js",
+    "start": "python3 -m http.server 8080"
+  }
+}
